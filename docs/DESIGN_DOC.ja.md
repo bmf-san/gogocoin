@@ -229,7 +229,7 @@ if apiErr := new(domain.Error); errors.As(err, &apiErr) {
 
 ### 4.1 Composition Root
 
-Composition Root は**呼び出し側リポジトリ**に存在する（例: `example/cmd/main.go`、`my-gogocoin/cmd/main.go`）。gogocoin 本体はライブラリであり、`cmd/` ディレクトリは持たない。
+Composition Root は**呼び出し側リポジトリ**に存在する（例: `example/cmd/main.go`）。gogocoin 本体はライブラリであり、`cmd/` ディレクトリは持たない。
 
 典型的なエントリーポイント:
 
