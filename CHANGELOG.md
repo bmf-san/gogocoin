@@ -1,5 +1,28 @@
 # Changelog
 
+## [1.13.1](https://github.com/bmf-san/gogocoin/compare/v1.13.0...v1.13.1) (2026-12-11)
+
+
+### Documentation
+
+* drop references to the private my-gogocoin repository ([#167](https://github.com/bmf-san/gogocoin/issues/167)) ([cb7ef81](https://github.com/bmf-san/gogocoin/commit/cb7ef81ef9adf8cc59924259e3cda4ad71d8544b))
+
+
+### Build System
+
+* **deps:** bump github.com/mattn/go-sqlite3 from 1.14.50 to 1.14.52 ([#159](https://github.com/bmf-san/gogocoin/issues/159)) ([5f813ea](https://github.com/bmf-san/gogocoin/commit/5f813ead24b1c0e10f4c61cdba46a6df33080b6d))
+* **deps:** bump github.com/mattn/go-sqlite3 from 1.14.52 to 1.14.53 ([#162](https://github.com/bmf-san/gogocoin/issues/162)) ([dcb11fa](https://github.com/bmf-san/gogocoin/commit/dcb11fa48eb68e13bae17420ae2a0e74ae1dd46b))
+* **deps:** bump github.com/oapi-codegen/runtime from 1.7.0 to 1.8.0 ([#160](https://github.com/bmf-san/gogocoin/issues/160)) ([4e35e52](https://github.com/bmf-san/gogocoin/commit/4e35e5293293eb37f9c6573dceac11688f1b4cd3))
+* **deps:** bump github.com/oapi-codegen/runtime from 1.8.0 to 1.9.0 ([#161](https://github.com/bmf-san/gogocoin/issues/161)) ([0ec04b6](https://github.com/bmf-san/gogocoin/commit/0ec04b66260b09e3d0da232537de78eb500e6463))
+* **deps:** bump github.com/oapi-codegen/runtime from 1.9.0 to 1.9.1 ([#163](https://github.com/bmf-san/gogocoin/issues/163)) ([b08f553](https://github.com/bmf-san/gogocoin/commit/b08f5539af11ab451d694b8ab809a8bf94ecb512))
+* tidy the example module ([#164](https://github.com/bmf-san/gogocoin/issues/164)) ([cdacf65](https://github.com/bmf-san/gogocoin/commit/cdacf65f384d5d0b3b2c7a8726d7ad2a4552f973))
+
+
+### Continuous Integration
+
+* run PR automation on pull_request instead of pull_request_target ([#166](https://github.com/bmf-san/gogocoin/issues/166)) ([0f709f9](https://github.com/bmf-san/gogocoin/commit/0f709f9df0db7ad2bb0cb8a1aeac8f59f8a6d2cf))
+* use the latest Go 1.26 patch release in CI ([#168](https://github.com/bmf-san/gogocoin/issues/168)) ([e21048f](https://github.com/bmf-san/gogocoin/commit/e21048f066c094a3f45e6268aedb72ddf55199c6))
+
 ## [1.13.0](https://github.com/bmf-san/gogocoin/compare/v1.12.0...v1.13.0) (2026-08-27)
 
 
