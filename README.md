@@ -213,8 +213,6 @@ func main() {
 }
 ```
 
-> Reference implementation: [bmf-san/my-gogocoin](https://github.com/bmf-san/my-gogocoin)
-
 ## Documentation
 
 | Document | Description |
@@ -288,7 +286,6 @@ make generate
 ## Related
 
 - [example/](example/) — Working sample for using gogocoin as a library (in this repository)
-- [bmf-san/my-gogocoin](https://github.com/bmf-san/my-gogocoin) — Example production repository using gogocoin
 - [gogocoin-vps-template](https://github.com/bmf-san/gogocoin-vps-template) — Template for deploying to a VPS (ConoHa, etc.) with systemd + GitHub Actions
 
 ## Contributing

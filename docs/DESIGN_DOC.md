@@ -229,7 +229,7 @@ if apiErr := new(domain.Error); errors.As(err, &apiErr) {
 
 ### 4.1 Composition Root
 
-The Composition Root lives in the **caller's repository** (e.g. `example/cmd/main.go`, `my-gogocoin/cmd/main.go`). gogocoin itself is a library; it does not ship a `cmd/` directory.
+The Composition Root lives in the **caller's repository** (e.g. `example/cmd/main.go`). gogocoin itself is a library; it does not ship a `cmd/` directory.
 
 A typical entry point:
 
